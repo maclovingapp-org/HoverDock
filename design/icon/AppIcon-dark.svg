@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#25221F"/>
+      <stop offset="1" stop-color="#1A1816"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#paper)"/>
+  <!-- The mounted picture: a window in a mat with a hairline frame -->
+  <g>
+    <rect x="200" y="150" width="624" height="408" rx="14" fill="#2E2A26" stroke="#EFE8DC" stroke-width="5"/>
+  </g>
+  <rect x="234" y="184" width="556" height="340" rx="8" fill="#EFE8DC"/>
+  <rect x="234" y="184" width="556" height="58" rx="8" fill="#D9D0C1"/>
+  <rect x="234" y="226" width="556" height="16" fill="#D9D0C1"/>
+  <circle cx="270" cy="213" r="10" fill="#6E675D"/>
+  <circle cx="302" cy="213" r="10" fill="#6E675D"/>
+  <circle cx="334" cy="213" r="10" fill="#6E675D"/>
+  <rect x="274" y="278" width="230" height="22" rx="6" fill="#2A2724" opacity="0.95"/>
+  <rect x="274" y="326" width="470" height="14" rx="7" fill="#2A2724" opacity="0.5"/>
+  <rect x="274" y="360" width="420" height="14" rx="7" fill="#2A2724" opacity="0.5"/>
+  <rect x="274" y="394" width="450" height="14" rx="7" fill="#2A2724" opacity="0.5"/>
+  <rect x="274" y="428" width="300" height="14" rx="7" fill="#2A2724" opacity="0.5"/>
+  <rect x="274" y="462" width="380" height="14" rx="7" fill="#2A2724" opacity="0.5"/>
+  <!-- The label tab, with the gallery dot -->
+  <rect x="200" y="586" width="330" height="98" rx="8" fill="#2E2A26" stroke="#EFE8DC" stroke-width="5"/>
+  <circle cx="246" cy="635" r="15" fill="#EC8A72"/>
+  <rect x="282" y="612" width="200" height="20" rx="6" fill="#EFE8DC"/>
+  <rect x="282" y="646" width="150" height="13" rx="6.5" fill="#9D958A"/>
+  <!-- The Dock shelf -->
+  <rect x="150" y="748" width="724" height="136" rx="44" fill="#2E2A26" stroke="#3F3A34" stroke-width="4"/>
+  <rect x="252" y="770" width="92" height="92" rx="24" fill="#6F6250"/>
+  <rect x="466" y="770" width="92" height="92" rx="24" fill="#EFE8DC"/>
+  <rect x="680" y="770" width="92" height="92" rx="24" fill="#56605C"/>
+  <!-- The pointer resting on the middle icon -->
+  <path d="M 540 800 L 540 900 L 564 878 L 582 916 L 600 908 L 583 871 L 616 868 Z" fill="#22201C" stroke="#EFE8DC" stroke-width="7" stroke-linejoin="round"/>
+</svg>

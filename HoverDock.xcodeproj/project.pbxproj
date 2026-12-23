@@ -1,0 +1,640 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0197E81527D46E23C183AC1C /* PeekWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 510AB9D4B034D5A381D84C66 /* PeekWindow.swift */; };
+		0F8C1BA21A49878C39F1060D /* ThumbnailService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B497E2FDFD181EAD85F4636 /* ThumbnailService.swift */; };
+		1479B67AA7A106ABB078FA19 /* HoverDockCore in Frameworks */ = {isa = PBXBuildFile; productRef = FA99A0252685191B6181233B /* HoverDockCore */; };
+		17597BFA0106E06C648FA6E2 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13CC2BC22CA8DBF4014A86D3 /* SettingsView.swift */; };
+		1822449BD19D17B93DE21B8E /* StripView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99A9090D68D5F530277290AF /* StripView.swift */; };
+		24346211D26EB29DC8965103 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 509D65D04B0DFFEA6DE5E91A /* AppModel.swift */; };
+		25BE6A8A495B1BB26951EAA8 /* WindowActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7B0AE705533CF8BE02F9858 /* WindowActions.swift */; };
+		2921869FE09B0F40F5677985 /* LoginItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = C158B708A4A95DE55F07E062 /* LoginItem.swift */; };
+		2F4793922084C222F3D0F6EE /* AppIdentity.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEBCE8BA004523BBE8D6843E /* AppIdentity.swift */; };
+		34EBCC6AF98D94B38BBAEC12 /* StripModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC4EC00EC3F279EFF7E90887 /* StripModel.swift */; };
+		3D0EC7781A3B0F8B01CE3E48 /* HoverDockCore in Frameworks */ = {isa = PBXBuildFile; productRef = A28AD86365ABE1B342843DF4 /* HoverDockCore */; };
+		49E9D8E87B257A8B7026ADCD /* ScreenCaptureKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0AFE1C1C39E8B5C3D849B12F /* ScreenCaptureKit.framework */; };
+		5087D372E53D502358040F60 /* StripPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AF96E99D3D08C7F42ABFA18 /* StripPanel.swift */; };
+		60C48E0FE82D67498BCC67D7 /* HoverDockApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF912F637E38E3E08F461822 /* HoverDockApp.swift */; };
+		6B6858A8A01CB95C2B0740E2 /* SettingsWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C03A82656D199E723191BC3 /* SettingsWindowController.swift */; };
+		6D6212B754FA0AFC46E094AD /* DockClickMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1382F4371BAD5689332F351 /* DockClickMonitor.swift */; };
+		70CF5F347185E025A513D3FA /* DebugTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = A83850889E2D72ADA68CB218 /* DebugTools.swift */; };
+		73C30ECEB9C6AF33C76DAE69 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = C0B004E4621EE0444CCC1CC9 /* AppIcon.icon */; };
+		7C588571AF4D1016176C67F8 /* MaclovingOnboarding in Frameworks */ = {isa = PBXBuildFile; productRef = CB42FF7FE7D7340BA5E18075 /* MaclovingOnboarding */; };
+		84958343FC0488233B2842DF /* WindowInventory.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD36E9F0520ABF36FFB344D4 /* WindowInventory.swift */; };
+		8FBCDA0502966EE375BA1AF1 /* AppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B18D62446FB48E4A513092D /* AppTests.swift */; };
+		9D4E86CFF8096306E012CAA4 /* MaclovingKit in Frameworks */ = {isa = PBXBuildFile; productRef = 9181D352B2B362BDCB6F267C /* MaclovingKit */; };
+		A86CC967998668E1B6A0C5CC /* Onboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F4A5639D635DCD76E2DBC1C /* Onboarding.swift */; };
+		B8AAC02711750AF52C384900 /* DockWatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F72AA735293B89E6917E89E /* DockWatcher.swift */; };
+		CDEA3903F5C5CD0E4CE49143 /* Permissions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 853FC6053417D2A2892339B5 /* Permissions.swift */; };
+		CE0420263AA3D6012953000B /* AXElement.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E59536E45DA33DD60994A2 /* AXElement.swift */; };
+		E37601605B7FD8F31C7E5B16 /* SampleStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C81381D1BFE8329B413F064 /* SampleStrip.swift */; };
+		F497FA6790791BA7105E10F9 /* ServiceManagement.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D73228DDA65D95906DA6DFDB /* ServiceManagement.framework */; };
+		F8DE3C49C45DDDD5E99E57B8 /* PreviewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD8F1F8E38A7980D80004B06 /* PreviewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E7B4F50ABFF37E43D6E3D78C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CB4024BE71F63EB5AB5924D4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 69EDA804A4100E7FBE46E2A9;
+			remoteInfo = HoverDock;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0AFE1C1C39E8B5C3D849B12F /* ScreenCaptureKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ScreenCaptureKit.framework; path = System/Library/Frameworks/ScreenCaptureKit.framework; sourceTree = SDKROOT; };
+		13CC2BC22CA8DBF4014A86D3 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		1F4A5639D635DCD76E2DBC1C /* Onboarding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Onboarding.swift; sourceTree = "<group>"; };
+		267C0A2538D56EE86BC78108 /* HoverDock.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HoverDock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		31F121EEEBD100135D8EF267 /* HoverDockCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = HoverDockCore; path = Packages/HoverDockCore; sourceTree = SOURCE_ROOT; };
+		509D65D04B0DFFEA6DE5E91A /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		510AB9D4B034D5A381D84C66 /* PeekWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeekWindow.swift; sourceTree = "<group>"; };
+		5B18D62446FB48E4A513092D /* AppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTests.swift; sourceTree = "<group>"; };
+		5C03A82656D199E723191BC3 /* SettingsWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsWindowController.swift; sourceTree = "<group>"; };
+		5C81381D1BFE8329B413F064 /* SampleStrip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleStrip.swift; sourceTree = "<group>"; };
+		717B2E276B8978EF7B283574 /* HoverDockTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HoverDockTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		853FC6053417D2A2892339B5 /* Permissions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Permissions.swift; sourceTree = "<group>"; };
+		8AF96E99D3D08C7F42ABFA18 /* StripPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StripPanel.swift; sourceTree = "<group>"; };
+		8B497E2FDFD181EAD85F4636 /* ThumbnailService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThumbnailService.swift; sourceTree = "<group>"; };
+		8F72AA735293B89E6917E89E /* DockWatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockWatcher.swift; sourceTree = "<group>"; };
+		99A9090D68D5F530277290AF /* StripView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StripView.swift; sourceTree = "<group>"; };
+		A83850889E2D72ADA68CB218 /* DebugTools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugTools.swift; sourceTree = "<group>"; };
+		B761058E02ED4A5AD58F9ECB /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+		BC4EC00EC3F279EFF7E90887 /* StripModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StripModel.swift; sourceTree = "<group>"; };
+		BD8F1F8E38A7980D80004B06 /* PreviewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewController.swift; sourceTree = "<group>"; };
+		C0B004E4621EE0444CCC1CC9 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		C1382F4371BAD5689332F351 /* DockClickMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockClickMonitor.swift; sourceTree = "<group>"; };
+		C158B708A4A95DE55F07E062 /* LoginItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginItem.swift; sourceTree = "<group>"; };
+		CD36E9F0520ABF36FFB344D4 /* WindowInventory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowInventory.swift; sourceTree = "<group>"; };
+		D0E59536E45DA33DD60994A2 /* AXElement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AXElement.swift; sourceTree = "<group>"; };
+		D73228DDA65D95906DA6DFDB /* ServiceManagement.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ServiceManagement.framework; path = System/Library/Frameworks/ServiceManagement.framework; sourceTree = SDKROOT; };
+		E7B0AE705533CF8BE02F9858 /* WindowActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowActions.swift; sourceTree = "<group>"; };
+		EEBCE8BA004523BBE8D6843E /* AppIdentity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIdentity.swift; sourceTree = "<group>"; };
+		EF912F637E38E3E08F461822 /* HoverDockApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HoverDockApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		71059DBB07A01466870B0BBA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1479B67AA7A106ABB078FA19 /* HoverDockCore in Frameworks */,
+				9D4E86CFF8096306E012CAA4 /* MaclovingKit in Frameworks */,
+				7C588571AF4D1016176C67F8 /* MaclovingOnboarding in Frameworks */,
+				49E9D8E87B257A8B7026ADCD /* ScreenCaptureKit.framework in Frameworks */,
+				F497FA6790791BA7105E10F9 /* ServiceManagement.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E2E0FA685D6620B54F383E72 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D0EC7781A3B0F8B01CE3E48 /* HoverDockCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		138F610975469577285893A8 /* HoverDockTests */ = {
+			isa = PBXGroup;
+			children = (
+				5B18D62446FB48E4A513092D /* AppTests.swift */,
+			);
+			path = HoverDockTests;
+			sourceTree = "<group>";
+		};
+		2AA57505AE84E53657D5323A = {
+			isa = PBXGroup;
+			children = (
+				E9599724E71334B131B613D8 /* Config */,
+				65C25CA5DA2AFE143586EC65 /* HoverDock */,
+				138F610975469577285893A8 /* HoverDockTests */,
+				F9480FD8A45C897B6A99FE4D /* Packages */,
+				A60AB0A1B2594F7D0500D2F5 /* Frameworks */,
+				A6CD8976D252DEE62A2D4B6C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5BE1CC32167875A51CA59F1F /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				1F4A5639D635DCD76E2DBC1C /* Onboarding.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		65C25CA5DA2AFE143586EC65 /* HoverDock */ = {
+			isa = PBXGroup;
+			children = (
+				A664558B9B77E2370E64956E /* App */,
+				7B672AF7F3CC8EC621A30C28 /* Debug */,
+				AB230FB19853FE626814EE27 /* Engine */,
+				5BE1CC32167875A51CA59F1F /* Onboarding */,
+				AC7DE03D415D0B3C90FBDE70 /* Resources */,
+				F73C6F50AFBEF39F1488A87B /* Settings */,
+				EDD21044A6370E215AAEC352 /* Strip */,
+			);
+			path = HoverDock;
+			sourceTree = "<group>";
+		};
+		7B672AF7F3CC8EC621A30C28 /* Debug */ = {
+			isa = PBXGroup;
+			children = (
+				A83850889E2D72ADA68CB218 /* DebugTools.swift */,
+			);
+			path = Debug;
+			sourceTree = "<group>";
+		};
+		A60AB0A1B2594F7D0500D2F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				0AFE1C1C39E8B5C3D849B12F /* ScreenCaptureKit.framework */,
+				D73228DDA65D95906DA6DFDB /* ServiceManagement.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A664558B9B77E2370E64956E /* App */ = {
+			isa = PBXGroup;
+			children = (
+				EEBCE8BA004523BBE8D6843E /* AppIdentity.swift */,
+				509D65D04B0DFFEA6DE5E91A /* AppModel.swift */,
+				EF912F637E38E3E08F461822 /* HoverDockApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A6CD8976D252DEE62A2D4B6C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				267C0A2538D56EE86BC78108 /* HoverDock.app */,
+				717B2E276B8978EF7B283574 /* HoverDockTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AB230FB19853FE626814EE27 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				D0E59536E45DA33DD60994A2 /* AXElement.swift */,
+				C1382F4371BAD5689332F351 /* DockClickMonitor.swift */,
+				8F72AA735293B89E6917E89E /* DockWatcher.swift */,
+				C158B708A4A95DE55F07E062 /* LoginItem.swift */,
+				853FC6053417D2A2892339B5 /* Permissions.swift */,
+				8B497E2FDFD181EAD85F4636 /* ThumbnailService.swift */,
+				E7B0AE705533CF8BE02F9858 /* WindowActions.swift */,
+				CD36E9F0520ABF36FFB344D4 /* WindowInventory.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		AC7DE03D415D0B3C90FBDE70 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				C0B004E4621EE0444CCC1CC9 /* AppIcon.icon */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		E9599724E71334B131B613D8 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				B761058E02ED4A5AD58F9ECB /* Base.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		EDD21044A6370E215AAEC352 /* Strip */ = {
+			isa = PBXGroup;
+			children = (
+				510AB9D4B034D5A381D84C66 /* PeekWindow.swift */,
+				BD8F1F8E38A7980D80004B06 /* PreviewController.swift */,
+				5C81381D1BFE8329B413F064 /* SampleStrip.swift */,
+				BC4EC00EC3F279EFF7E90887 /* StripModel.swift */,
+				8AF96E99D3D08C7F42ABFA18 /* StripPanel.swift */,
+				99A9090D68D5F530277290AF /* StripView.swift */,
+			);
+			path = Strip;
+			sourceTree = "<group>";
+		};
+		F73C6F50AFBEF39F1488A87B /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				13CC2BC22CA8DBF4014A86D3 /* SettingsView.swift */,
+				5C03A82656D199E723191BC3 /* SettingsWindowController.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		F9480FD8A45C897B6A99FE4D /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				31F121EEEBD100135D8EF267 /* HoverDockCore */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		35E08F99C06E3DE5EBBAFCB2 /* HoverDockTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4659987C29AC0A6C0587F5EC /* Build configuration list for PBXNativeTarget "HoverDockTests" */;
+			buildPhases = (
+				6432233AFF3F2911CA11F4EE /* Sources */,
+				E2E0FA685D6620B54F383E72 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C4D2DED2D7ED029E54FF97B7 /* PBXTargetDependency */,
+			);
+			name = HoverDockTests;
+			packageProductDependencies = (
+				A28AD86365ABE1B342843DF4 /* HoverDockCore */,
+			);
+			productName = HoverDockTests;
+			productReference = 717B2E276B8978EF7B283574 /* HoverDockTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		69EDA804A4100E7FBE46E2A9 /* HoverDock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5BF01CEA845C34D558DF38DB /* Build configuration list for PBXNativeTarget "HoverDock" */;
+			buildPhases = (
+				932ABAB240035D94EFF204BB /* Sources */,
+				1C81CE8DC10F244632C353B5 /* Resources */,
+				71059DBB07A01466870B0BBA /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HoverDock;
+			packageProductDependencies = (
+				FA99A0252685191B6181233B /* HoverDockCore */,
+				9181D352B2B362BDCB6F267C /* MaclovingKit */,
+				CB42FF7FE7D7340BA5E18075 /* MaclovingOnboarding */,
+			);
+			productName = HoverDock;
+			productReference = 267C0A2538D56EE86BC78108 /* HoverDock.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CB4024BE71F63EB5AB5924D4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					35E08F99C06E3DE5EBBAFCB2 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					69EDA804A4100E7FBE46E2A9 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = FB693970E4AE8AF857EB7FA8 /* Build configuration list for PBXProject "HoverDock" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2AA57505AE84E53657D5323A;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2F8CF085F0AF5B9CFAD31D56 /* XCRemoteSwiftPackageReference "macloving-kit" */,
+				5516ED08A3C245B7B8268642 /* XCLocalSwiftPackageReference "Packages/HoverDockCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A6CD8976D252DEE62A2D4B6C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69EDA804A4100E7FBE46E2A9 /* HoverDock */,
+				35E08F99C06E3DE5EBBAFCB2 /* HoverDockTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1C81CE8DC10F244632C353B5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				73C30ECEB9C6AF33C76DAE69 /* AppIcon.icon in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6432233AFF3F2911CA11F4EE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8FBCDA0502966EE375BA1AF1 /* AppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		932ABAB240035D94EFF204BB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE0420263AA3D6012953000B /* AXElement.swift in Sources */,
+				2F4793922084C222F3D0F6EE /* AppIdentity.swift in Sources */,
+				24346211D26EB29DC8965103 /* AppModel.swift in Sources */,
+				70CF5F347185E025A513D3FA /* DebugTools.swift in Sources */,
+				6D6212B754FA0AFC46E094AD /* DockClickMonitor.swift in Sources */,
+				B8AAC02711750AF52C384900 /* DockWatcher.swift in Sources */,
+				60C48E0FE82D67498BCC67D7 /* HoverDockApp.swift in Sources */,
+				2921869FE09B0F40F5677985 /* LoginItem.swift in Sources */,
+				A86CC967998668E1B6A0C5CC /* Onboarding.swift in Sources */,
+				0197E81527D46E23C183AC1C /* PeekWindow.swift in Sources */,
+				CDEA3903F5C5CD0E4CE49143 /* Permissions.swift in Sources */,
+				F8DE3C49C45DDDD5E99E57B8 /* PreviewController.swift in Sources */,
+				E37601605B7FD8F31C7E5B16 /* SampleStrip.swift in Sources */,
+				17597BFA0106E06C648FA6E2 /* SettingsView.swift in Sources */,
+				6B6858A8A01CB95C2B0740E2 /* SettingsWindowController.swift in Sources */,
+				34EBCC6AF98D94B38BBAEC12 /* StripModel.swift in Sources */,
+				5087D372E53D502358040F60 /* StripPanel.swift in Sources */,
+				1822449BD19D17B93DE21B8E /* StripView.swift in Sources */,
+				0F8C1BA21A49878C39F1060D /* ThumbnailService.swift in Sources */,
+				25BE6A8A495B1BB26951EAA8 /* WindowActions.swift in Sources */,
+				84958343FC0488233B2842DF /* WindowInventory.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C4D2DED2D7ED029E54FF97B7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 69EDA804A4100E7FBE46E2A9 /* HoverDock */;
+			targetProxy = E7B4F50ABFF37E43D6E3D78C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0D79115A5EB153B57866405F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = HoverDock/Resources/HoverDock.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HoverDock/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+			};
+			name = Debug;
+		};
+		13DE2E35B4C20AD9AD141457 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.macloving.hoverdock.tests;
+				PRODUCT_NAME = HoverDockTests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HoverDock.app/Contents/MacOS/HoverDock";
+			};
+			name = Debug;
+		};
+		1AFDAD429C6315B25EA83BE2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B761058E02ED4A5AD58F9ECB /* Base.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8603A5FE93895950B0B3AA77 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B761058E02ED4A5AD58F9ECB /* Base.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		984A427FF2D48BF00E0F8EA5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.macloving.hoverdock.tests;
+				PRODUCT_NAME = HoverDockTests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HoverDock.app/Contents/MacOS/HoverDock";
+			};
+			name = Release;
+		};
+		AF448C42D6AFC6E470DE528C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = HoverDock/Resources/HoverDock.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HoverDock/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4659987C29AC0A6C0587F5EC /* Build configuration list for PBXNativeTarget "HoverDockTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13DE2E35B4C20AD9AD141457 /* Debug */,
+				984A427FF2D48BF00E0F8EA5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5BF01CEA845C34D558DF38DB /* Build configuration list for PBXNativeTarget "HoverDock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0D79115A5EB153B57866405F /* Debug */,
+				AF448C42D6AFC6E470DE528C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FB693970E4AE8AF857EB7FA8 /* Build configuration list for PBXProject "HoverDock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1AFDAD429C6315B25EA83BE2 /* Debug */,
+				8603A5FE93895950B0B3AA77 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		5516ED08A3C245B7B8268642 /* XCLocalSwiftPackageReference "Packages/HoverDockCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/HoverDockCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		2F8CF085F0AF5B9CFAD31D56 /* XCRemoteSwiftPackageReference "macloving-kit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/maclovingapp-org/macloving-kit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9181D352B2B362BDCB6F267C /* MaclovingKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2F8CF085F0AF5B9CFAD31D56 /* XCRemoteSwiftPackageReference "macloving-kit" */;
+			productName = MaclovingKit;
+		};
+		A28AD86365ABE1B342843DF4 /* HoverDockCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HoverDockCore;
+		};
+		CB42FF7FE7D7340BA5E18075 /* MaclovingOnboarding */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2F8CF085F0AF5B9CFAD31D56 /* XCRemoteSwiftPackageReference "macloving-kit" */;
+			productName = MaclovingOnboarding;
+		};
+		FA99A0252685191B6181233B /* HoverDockCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HoverDockCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = CB4024BE71F63EB5AB5924D4 /* Project object */;
+}

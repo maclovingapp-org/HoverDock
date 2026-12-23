@@ -1,0 +1,12 @@
+// HoverDock version and update settings.
+
+// User-visible version (CFBundleShortVersionString), MAJOR.MINOR.PATCH. Set only when releasing.
+MARKETING_VERSION = 1.1.0
+// Build number (CFBundleVersion). Release builds get theirs from Macloving; it is never shown.
+CURRENT_PROJECT_VERSION = 1
+
+// Sparkle: MaclovingKit sets the feed from the slug. The EdDSA public key below matches the private key in
+// the login keychain (the release tools' generate_keys --account hoverdock), created 2026-11-14; Info.plist reads it as
+// SUPublicEDKey. Never change it: shipped copies only accept updates signed with this key. The private key
+// never lives in this repository.
+HOVERDOCK_SPARKLE_PUBLIC_KEY = hTMAPcHs1kbJpPS+QK7q3+l8twTRuX5Iwhtayss4Ueg=

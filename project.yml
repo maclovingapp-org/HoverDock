@@ -1,0 +1,97 @@
+# XcodeGen definition of HoverDock.xcodeproj. This file is the source of truth:
+# change it, run `xcodegen generate`, and commit both.
+name: HoverDock
+options:
+  bundleIdPrefix: com.macloving.hoverdock
+  deploymentTarget:
+    macOS: "26.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+  groupSortPosition: top
+configFiles:
+  Debug: Config/Base.xcconfig
+  Release: Config/Base.xcconfig
+packages:
+  HoverDockCore:
+    path: Packages/HoverDockCore
+    group: Packages
+  # The local checkout of MaclovingKit (tag 0.6.0). This account can't read the private GitHub repo yet;
+  # switch back to `url: https://github.com/maclovingapp-org/macloving-kit, from: 0.6.0` when it can
+  # (OWNER-TODO.md).
+  MaclovingKit:
+    url: https://github.com/maclovingapp-org/macloving-kit
+    from: 1.0.0
+    group: Packages
+
+targets:
+  HoverDock:
+    type: application
+    platform: macOS
+    sources:
+      - path: HoverDock
+        excludes:
+          - "Resources/Info.plist"
+          - "Resources/HoverDock.entitlements"
+    dependencies:
+      - package: HoverDockCore
+        product: HoverDockCore
+      - package: MaclovingKit
+        product: MaclovingKit
+      - package: MaclovingKit
+        product: MaclovingOnboarding
+      - sdk: ScreenCaptureKit.framework
+      - sdk: ServiceManagement.framework
+    settings:
+      base:
+        INFOPLIST_FILE: HoverDock/Resources/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_ENTITLEMENTS: HoverDock/Resources/HoverDock.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/../Frameworks"
+        COMBINE_HIDPI_IMAGES: YES
+        ENABLE_PREVIEWS: YES
+      configs:
+        Release:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: ""
+
+  HoverDockTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: HoverDockTests
+    dependencies:
+      - target: HoverDock
+      - package: HoverDockCore
+        product: HoverDockCore
+    settings:
+      base:
+        PRODUCT_NAME: HoverDockTests
+        PRODUCT_BUNDLE_IDENTIFIER: com.macloving.hoverdock.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/HoverDock.app/Contents/MacOS/HoverDock"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        ENABLE_HARDENED_RUNTIME: NO
+
+schemes:
+  HoverDock:
+    build:
+      targets:
+        HoverDock: all
+        HoverDockTests: [test]
+      postActions:
+        - name: Thin embedded frameworks to arm64
+          settingsTarget: HoverDock
+          script: |
+            "${SRCROOT}/script/thin-frameworks.sh"
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - HoverDockTests
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release

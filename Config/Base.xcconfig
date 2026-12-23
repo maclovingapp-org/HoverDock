@@ -1,0 +1,28 @@
+// Build settings shared by every HoverDock target and configuration.
+// Identity lives here and only here: the product name, slug and bundle ID.
+#include "Version.xcconfig"
+
+PRODUCT_NAME = HoverDock
+HOVERDOCK_SLUG = hoverdock
+PRODUCT_BUNDLE_IDENTIFIER = com.macloving.hoverdock
+
+DEVELOPMENT_TEAM =
+CODE_SIGN_STYLE = Automatic
+CODE_SIGN_IDENTITY = Apple Development
+CODE_SIGN_IDENTITY[config=Release] = Apple Development
+
+MACOSX_DEPLOYMENT_TARGET = 26.0
+ARCHS = arm64
+ONLY_ACTIVE_ARCH = YES
+SDKROOT = macosx
+
+SWIFT_VERSION = 6.0
+SWIFT_STRICT_CONCURRENCY = complete
+SWIFT_UPCOMING_FEATURE_EXISTENTIAL_ANY = YES
+SWIFT_TREAT_WARNINGS_AS_ERRORS = NO
+GCC_TREAT_WARNINGS_AS_ERRORS = NO
+
+ENABLE_HARDENED_RUNTIME = YES
+ENABLE_USER_SCRIPT_SANDBOXING = NO
+DEAD_CODE_STRIPPING = YES
+ENABLE_APP_SANDBOX = NO

@@ -1,0 +1,21 @@
+# Build output (never inside this SMB folder
+build/
+DerivedData/
+.build/
+.swiftpm/
+
+# Xcode per-user state
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# macOS
+.DS_Store
+
+# Release artifacts and signing material must never be committed
+*.zip
+*.dmg
+*.p12
+*.p8
+*.pem
+graphify-out/

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- HoverDock is not sandboxed (it reads other apps' windows through Accessibility) and runs with
+	     the Hardened Runtime and no exceptions. Accessibility and Screen Recording are privacy
+	     permissions (TCC) that the person grants in System Settings; they need no entitlement.
+	     See docs/Permissions.md. -->
+</dict>
+</plist>

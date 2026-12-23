@@ -1,0 +1,553 @@
+[
+  {
+    "children" : [
+      {
+        "frame" : [
+          [
+            46.88751220703125,
+            1043.1124267578125
+          ],
+          [
+            52.887535095214844,
+            68.8875732421875
+          ]
+        ],
+        "isApplicationRunning" : true,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Finder",
+        "url" : "file:\/\/\/System\/Library\/CoreServices\/Finder.app\/"
+      },
+      {
+        "frame" : [
+          [
+            99.775047302246094,
+            1043.1124267578125
+          ],
+          [
+            52.887535095214844,
+            68.8875732421875
+          ]
+        ],
+        "isApplicationRunning" : true,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Google Chrome",
+        "url" : "file:\/\/\/Applications\/Google%20Chrome.app\/"
+      },
+      {
+        "frame" : [
+          [
+            152.66258239746094,
+            1043.1124267578125
+          ],
+          [
+            52.887527465820312,
+            68.8875732421875
+          ]
+        ],
+        "isApplicationRunning" : true,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Microsoft Edge",
+        "url" : "file:\/\/\/Applications\/Microsoft%20Edge.app\/"
+      },
+      {
+        "frame" : [
+          [
+            205.55010986328125,
+            1043.1124267578125
+          ],
+          [
+            52.887542724609375,
+            68.8875732421875
+          ]
+        ],
+        "isApplicationRunning" : true,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Mail",
+        "url" : "file:\/\/\/System\/Applications\/Mail.app\/"
+      },
+      {
+        "frame" : [
+          [
+            258.43765258789062,
+            1043.1124267578125
+          ],
+          [
+            52.887542724609375,
+            68.8875732421875
+          ]
+        ],
+        "isApplicationRunning" : true,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Messages",
+        "url" : "file:\/\/\/System\/Applications\/Messages.app\/"
+      },
+      {
+        "frame" : [
+          [
+            311.3251953125,
+            1043.1124267578125
+          ],
+          [
+            52.887542724609375,
+            68.8875732421875
+          ]
+        ],
+        "isApplicationRunning" : true,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Slack",
+        "url" : "file:\/\/\/Applications\/Slack.app\/"
+      },
+      {
+        "frame" : [
+          [
+            364.21270751953125,
+            1043.1124267578125
+          ],
+          [
+            52.887542724609375,
+            68.8875732421875
+          ]
+        ],
+        "isApplicationRunning" : true,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Folevi",
+        "url" : "file:\/\/\/Applications\/Folevi.app\/"
+      },
+      {
+        "frame" : [
+          [
+            417.10025024414062,
+            1043.1124267578125
+          ],
+          [
+            52.887542724609375,
+            68.8875732421875
+          ]
+        ],
+        "isApplicationRunning" : true,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "ChatGPT",
+        "url" : "file:\/\/\/Applications\/ChatGPT.app\/"
+      },
+      {
+        "frame" : [
+          [
+            469.98779296875,
+            1043.112548828125
+          ],
+          [
+            52.88751220703125,
+            68.887451171875
+          ]
+        ],
+        "isApplicationRunning" : true,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Notebook — Work",
+        "url" : "file:\/\/\/Users\/example\/Applications\/Notebook%20%E2%80%94%20Work.app\/"
+      },
+      {
+        "frame" : [
+          [
+            522.87530517578125,
+            1043.112548828125
+          ],
+          [
+            52.88751220703125,
+            68.887451171875
+          ]
+        ],
+        "isApplicationRunning" : true,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Notebook — Home",
+        "url" : "file:\/\/\/Users\/example\/Applications\/Notebook%20%E2%80%94%20Home.app\/"
+      },
+      {
+        "frame" : [
+          [
+            575.76287841796875,
+            1043.112548828125
+          ],
+          [
+            52.88751220703125,
+            68.887451171875
+          ]
+        ],
+        "isApplicationRunning" : true,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "ColorStill",
+        "url" : "file:\/\/\/Applications\/ColorStill.app\/"
+      },
+      {
+        "frame" : [
+          [
+            628.650390625,
+            1043.112548828125
+          ],
+          [
+            52.88751220703125,
+            68.887451171875
+          ]
+        ],
+        "isApplicationRunning" : false,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Asana",
+        "url" : "file:\/\/\/Applications\/Asana.app\/"
+      },
+      {
+        "frame" : [
+          [
+            681.5379638671875,
+            1043.112548828125
+          ],
+          [
+            52.88751220703125,
+            68.887451171875
+          ]
+        ],
+        "isApplicationRunning" : true,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Calendar",
+        "url" : "file:\/\/\/System\/Applications\/Calendar.app\/"
+      },
+      {
+        "frame" : [
+          [
+            734.42547607421875,
+            1043.112548828125
+          ],
+          [
+            52.88751220703125,
+            68.887451171875
+          ]
+        ],
+        "isApplicationRunning" : false,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Taskeni",
+        "url" : "file:\/\/\/Applications\/Taskeni.app\/"
+      },
+      {
+        "frame" : [
+          [
+            787.31298828125,
+            1043.112548828125
+          ],
+          [
+            52.88751220703125,
+            68.887451171875
+          ]
+        ],
+        "isApplicationRunning" : true,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Sketch",
+        "url" : "file:\/\/\/Applications\/Sketch.app\/"
+      },
+      {
+        "frame" : [
+          [
+            840.2005615234375,
+            1043.112548828125
+          ],
+          [
+            52.88751220703125,
+            68.887451171875
+          ]
+        ],
+        "isApplicationRunning" : false,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Figma",
+        "url" : "file:\/\/\/Applications\/Figma.app\/"
+      },
+      {
+        "frame" : [
+          [
+            893.08807373046875,
+            1043.112548828125
+          ],
+          [
+            52.88751220703125,
+            68.887451171875
+          ]
+        ],
+        "isApplicationRunning" : false,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Fontwell",
+        "url" : "file:\/\/\/Applications\/Fontwell.app\/"
+      },
+      {
+        "frame" : [
+          [
+            945.9755859375,
+            1043.112548828125
+          ],
+          [
+            52.88751220703125,
+            68.887451171875
+          ]
+        ],
+        "isApplicationRunning" : false,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Reminders",
+        "url" : "file:\/\/\/System\/Applications\/Reminders.app\/"
+      },
+      {
+        "frame" : [
+          [
+            998.8631591796875,
+            1043.112548828125
+          ],
+          [
+            52.8875732421875,
+            68.887451171875
+          ]
+        ],
+        "isApplicationRunning" : false,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "VirtualBuddy",
+        "url" : "file:\/\/\/Applications\/VirtualBuddy.app\/"
+      },
+      {
+        "frame" : [
+          [
+            1051.750732421875,
+            1043.1124267578125
+          ],
+          [
+            52.8875732421875,
+            68.8875732421875
+          ]
+        ],
+        "isApplicationRunning" : true,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Macloving Manager",
+        "url" : "file:\/\/\/Applications\/Macloving%20Manager.app\/"
+      },
+      {
+        "frame" : [
+          [
+            1104.63818359375,
+            1043.1124267578125
+          ],
+          [
+            52.8875732421875,
+            68.8875732421875
+          ]
+        ],
+        "isApplicationRunning" : true,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Notes",
+        "url" : "file:\/\/\/System\/Applications\/Notes.app\/"
+      },
+      {
+        "frame" : [
+          [
+            1157.5257568359375,
+            1043.1124267578125
+          ],
+          [
+            52.8875732421875,
+            68.8875732421875
+          ]
+        ],
+        "isApplicationRunning" : false,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "MacAuth",
+        "url" : "file:\/\/\/Applications\/MacAuth.app\/"
+      },
+      {
+        "frame" : [
+          [
+            1210.413330078125,
+            1043.1124267578125
+          ],
+          [
+            23.7994384765625,
+            68.8875732421875
+          ]
+        ],
+        "role" : "AXDockItem",
+        "subrole" : "AXSeparatorDockItem",
+        "title" : ""
+      },
+      {
+        "frame" : [
+          [
+            1234.2127685546875,
+            1043.1124267578125
+          ],
+          [
+            52.8875732421875,
+            68.8875732421875
+          ]
+        ],
+        "isApplicationRunning" : true,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Claude",
+        "url" : "file:\/\/\/Applications\/Claude.app\/"
+      },
+      {
+        "frame" : [
+          [
+            1287.1002197265625,
+            1043.1124267578125
+          ],
+          [
+            52.8875732421875,
+            68.8875732421875
+          ]
+        ],
+        "isApplicationRunning" : true,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Claude",
+        "url" : "file:\/\/\/Applications\/Claude.app\/"
+      },
+      {
+        "frame" : [
+          [
+            1339.98779296875,
+            1043.1124267578125
+          ],
+          [
+            52.8875732421875,
+            68.8875732421875
+          ]
+        ],
+        "isApplicationRunning" : false,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "System Settings",
+        "url" : "file:\/\/\/System\/Applications\/System%20Settings.app\/"
+      },
+      {
+        "frame" : [
+          [
+            1392.8753662109375,
+            1043.1124267578125
+          ],
+          [
+            52.8875732421875,
+            68.8875732421875
+          ]
+        ],
+        "isApplicationRunning" : false,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Setapp",
+        "url" : "file:\/\/\/Applications\/Setapp.app\/"
+      },
+      {
+        "frame" : [
+          [
+            1445.7628173828125,
+            1043.1124267578125
+          ],
+          [
+            52.8875732421875,
+            68.8875732421875
+          ]
+        ],
+        "isApplicationRunning" : false,
+        "role" : "AXDockItem",
+        "subrole" : "AXApplicationDockItem",
+        "title" : "Phone",
+        "url" : "file:\/\/\/System\/Applications\/Phone.app\/"
+      },
+      {
+        "frame" : [
+          [
+            1498.650390625,
+            1043.1124267578125
+          ],
+          [
+            23.7994384765625,
+            68.8875732421875
+          ]
+        ],
+        "role" : "AXDockItem",
+        "subrole" : "AXSeparatorDockItem",
+        "title" : ""
+      },
+      {
+        "frame" : [
+          [
+            1522.4498291015625,
+            1043.1124267578125
+          ],
+          [
+            52.8875732421875,
+            68.8875732421875
+          ]
+        ],
+        "role" : "AXDockItem",
+        "subrole" : "AXFolderDockItem",
+        "title" : "Downloads",
+        "url" : "file:\/\/\/Users\/example\/Downloads\/"
+      },
+      {
+        "frame" : [
+          [
+            1575.33740234375,
+            1043.1124267578125
+          ],
+          [
+            52.8875732421875,
+            68.8875732421875
+          ]
+        ],
+        "role" : "AXDockItem",
+        "subrole" : "AXFolderDockItem",
+        "title" : "Screenshots",
+        "url" : "file:\/\/\/Users\/example\/Library\/CloudStorage\/Dropbox\/Screenshots\/"
+      },
+      {
+        "frame" : [
+          [
+            1628.224853515625,
+            1043.1124267578125
+          ],
+          [
+            52.8875732421875,
+            68.8875732421875
+          ]
+        ],
+        "role" : "AXDockItem",
+        "subrole" : "AXTrashDockItem",
+        "title" : "Trash"
+      }
+    ],
+    "frame" : [
+      [
+        39,
+        1038
+      ],
+      [
+        1650,
+        69
+      ]
+    ],
+    "role" : "AXList"
+  }
+]
