@@ -141,3 +141,18 @@ struct LiveAccessibilityTests {
         }
     }
 }
+
+@Suite("Accessibility values")
+struct AXElementTests {
+    @Test("Only real elements are accepted where an app should report windows or buttons")
+    func typeChecks() {
+        #expect(AXElement.from("not a window" as NSString) == nil)
+        #expect(AXElement.from(NSNumber(value: 7)) == nil)
+        #expect(AXElement.from(AXUIElementCreateApplication(getpid())) != nil)
+        #expect(AXElement.point("x" as NSString) == nil)
+        var size = CGSize(width: 1, height: 2)
+        let value = AXValueCreate(.cgSize, &size)!
+        #expect(AXElement.point(value) == nil)
+        #expect(AXElement.size(value) == size)
+    }
+}

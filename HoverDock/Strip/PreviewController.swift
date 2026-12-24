@@ -143,10 +143,12 @@ final class PreviewController {
     // MARK: Loading
 
     private func runningApp(for item: DockItem) -> NSRunningApplication? {
-        guard let path = item.url?.resolvingSymlinksInPath().path else { return nil }
-        return NSWorkspace.shared.runningApplications.first {
-            $0.bundleURL?.resolvingSymlinksInPath().path == path
-        }
+        guard let url = item.url else { return nil }
+        let apps = NSWorkspace.shared.runningApplications
+        // Nearly always the same path; resolving links reads the disk for every running app.
+        if let app = apps.first(where: { $0.bundleURL?.path == url.path }) { return app }
+        let path = url.resolvingSymlinksInPath().path
+        return apps.first { $0.bundleURL?.resolvingSymlinksInPath().path == path }
     }
 
     private func request(for app: NSRunningApplication, item: DockItem) -> WindowInventory.Request {

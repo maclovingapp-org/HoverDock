@@ -11,9 +11,30 @@ struct AXElement: @unchecked Sendable, Hashable {
     static let messagingTimeout: Float = 0.35
 
     static func application(_ pid: pid_t) -> AXElement {
-        let element = AXElement(ref: AXUIElementCreateApplication(pid))
-        AXUIElementSetMessagingTimeout(element.ref, messagingTimeout)
-        return element
+        AXElement(quick: AXUIElementCreateApplication(pid))
+    }
+
+    /// An element that answers within `messagingTimeout`. A timeout applies to one element only, not to
+    /// the windows and buttons read from it, so every element HoverDock keeps is made here. Without it an
+    /// app that hangs holds each call for macOS's default of several seconds.
+    private init(quick ref: AXUIElement) {
+        self.ref = ref
+        AXUIElementSetMessagingTimeout(ref, Self.messagingTimeout)
+    }
+
+    /// Reads an Accessibility element, or nil when another app put something else in its place. (Swift's
+    /// `as?` can't tell: it always succeeds for Core Foundation types.)
+    static func from(_ value: AnyObject) -> AXElement? {
+        guard CFGetTypeID(value) == AXUIElementGetTypeID() else { return nil }
+        return AXElement(quick: value as! AXUIElement)
+    }
+
+    /// Runs a change with macOS's own timeout: an app may take a moment to close or open a window, and
+    /// giving up early would report a failure for something that then happens.
+    private func patiently(_ change: () -> AXError) -> Bool {
+        AXUIElementSetMessagingTimeout(ref, 0)
+        defer { AXUIElementSetMessagingTimeout(ref, Self.messagingTimeout) }
+        return change() == .success
     }
 
     static func == (lhs: AXElement, rhs: AXElement) -> Bool { CFEqual(lhs.ref, rhs.ref) }
@@ -46,11 +67,10 @@ struct AXElement: @unchecked Sendable, Hashable {
     func string(_ attribute: String) -> String? { value(attribute) as? String }
     func bool(_ attribute: String) -> Bool? { (value(attribute) as? NSNumber)?.boolValue }
     func element(_ attribute: String) -> AXElement? {
-        guard let v = value(attribute), CFGetTypeID(v) == AXUIElementGetTypeID() else { return nil }
-        return AXElement(ref: v as! AXUIElement)
+        value(attribute).flatMap(Self.from)
     }
     func elements(_ attribute: String) -> [AXElement] {
-        (value(attribute) as? [AXUIElement])?.map(AXElement.init(ref:)) ?? []
+        (value(attribute) as? [AnyObject])?.compactMap(Self.from) ?? []
     }
 
     var frame: CGRect? {
@@ -68,12 +88,12 @@ struct AXElement: @unchecked Sendable, Hashable {
 
     @discardableResult
     func set(_ attribute: String, _ value: CFTypeRef) -> Bool {
-        AXUIElementSetAttributeValue(ref, attribute as CFString, value) == .success
+        patiently { AXUIElementSetAttributeValue(ref, attribute as CFString, value) }
     }
 
     @discardableResult
     func perform(_ action: String) -> Bool {
-        AXUIElementPerformAction(ref, action as CFString) == .success
+        patiently { AXUIElementPerformAction(ref, action as CFString) }
     }
 
     static func point(_ value: AnyObject) -> CGPoint? {

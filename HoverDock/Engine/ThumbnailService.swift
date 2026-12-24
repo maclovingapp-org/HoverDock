@@ -12,6 +12,9 @@ actor ThumbnailService {
     /// Minimised windows can't be captured, so their last thumbnail is kept this long.
     static let keepFor: TimeInterval = 30 * 60
 
+    /// How many windows are captured at once. An app can have hundreds.
+    static let concurrentCaptures = 6
+
     private var cache = ExpiringCache<UInt32, CGImage>(lifetime: freshFor, capacity: 40)
     private var content: SCShareableContent?
     private var contentDate = Date.distantPast
@@ -37,10 +40,13 @@ actor ThumbnailService {
             return CaptureJob(id: id, filter: filter, configuration: Self.configuration(for: filter, fitting: maxPixels))
         }
         await withTaskGroup(of: (UInt32, CGImage?).self) { group in
-            for job in jobs {
+            var waiting = jobs.makeIterator()
+            for job in (0..<Self.concurrentCaptures).compactMap({ _ in waiting.next() }) {
                 group.addTask { (job.id, await job.run()) }
             }
             for await (id, image) in group {
+                // The strip was closed: don't start on the rest.
+                if !Task.isCancelled, let job = waiting.next() { group.addTask { (job.id, await job.run()) } }
                 guard let image else { continue }
                 cache.insert(image, for: id)
                 await deliver(id, image)

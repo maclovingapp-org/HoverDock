@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1 — 2026-12-24
+
+- An app that doesn't respond no longer holds up HoverDock.
+- Previews come back by themselves after the Dock restarts.
+- Hovering over an app with many windows uses less memory.
+
 ## 1.1.0 — 2026-11-21
 
 - HoverDock now looks and feels like a native Mac app, in the strip, Settings and the welcome window.

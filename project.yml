@@ -15,13 +15,9 @@ packages:
   HoverDockCore:
     path: Packages/HoverDockCore
     group: Packages
-  # The local checkout of MaclovingKit (tag 0.6.0). This account can't read the private GitHub repo yet;
-  # switch back to `url: https://github.com/maclovingapp-org/macloving-kit, from: 0.6.0` when it can
-  # (OWNER-TODO.md).
   MaclovingKit:
     url: https://github.com/maclovingapp-org/macloving-kit
     from: 1.0.0
-    group: Packages
 
 targets:
   HoverDock:

@@ -192,7 +192,13 @@ public enum WindowMerger {
 
     static func isDocumentWindow(_ window: AXWindowSnapshot) -> Bool {
         guard let subrole = window.subrole, windowSubroles.contains(subrole) else { return false }
-        return window.frame.width >= minimumSize.width && window.frame.height >= minimumSize.height
+        return window.frame.width >= minimumSize.width && window.frame.height >= minimumSize.height && isPlaceable(window.frame)
+    }
+
+    /// Apps report their own frames, and AppKit raises an exception for a window placed at one that isn't
+    /// a real position.
+    static func isPlaceable(_ frame: CGRect) -> Bool {
+        [frame.minX, frame.minY, frame.width, frame.height].allSatisfy { $0.isFinite && abs($0) < 100_000 }
     }
 
     static func isLikelyDocument(_ window: CGWindowSnapshot) -> Bool {

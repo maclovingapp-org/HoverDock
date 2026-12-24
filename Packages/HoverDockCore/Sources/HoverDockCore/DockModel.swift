@@ -118,6 +118,12 @@ public enum DockStructure {
         }
     }
 
+    /// How long to wait before looking for the Dock's list again after `failures` failed tries, or nil to
+    /// stop until the Dock restarts: half a second at first, then doubling, for about half a minute.
+    public static func retryDelay(afterFailures failures: Int) -> TimeInterval? {
+        (0..<6).contains(failures) ? 0.5 * TimeInterval(1 << failures) : nil
+    }
+
     /// Returns the index of the Dock's item list among the application element's children.
     public static func locateItemList(in children: [AXNodeSnapshot]) -> Result<Int, Problem> {
         guard let index = children.firstIndex(where: { $0.role == "AXList" }) else { return .failure(.noItemList) }

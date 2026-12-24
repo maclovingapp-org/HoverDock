@@ -31,6 +31,8 @@ final class DockWatcher {
     private var dockPID: pid_t?
     private var workspaceTokens: [any NSObjectProtocol] = []
     private var trustToken: (any NSObjectProtocol)?
+    private var retry: Task<Void, Never>?
+    private var failedAttempts = 0
     private let log = Logger(subsystem: "com.macloving.hoverdock", category: "dock")
 
     func start() {
@@ -40,7 +42,10 @@ final class DockWatcher {
                 workspaceTokens.append(center.addObserver(forName: name, object: nil, queue: .main) { [weak self] note in
                     let app = note.userInfo?[NSWorkspace.applicationUserInfoKey] as? NSRunningApplication
                     guard app?.bundleIdentifier == "com.apple.dock" else { return }
-                    MainActor.assumeIsolated { self?.attach() }
+                    MainActor.assumeIsolated {
+                        self?.failedAttempts = 0
+                        self?.attach()
+                    }
                 })
             }
             // Posted whenever any app's Accessibility permission changes.
@@ -55,6 +60,7 @@ final class DockWatcher {
     }
 
     func stop() {
+        retry?.cancel()
         detach()
         workspaceTokens.forEach { NSWorkspace.shared.notificationCenter.removeObserver($0) }
         workspaceTokens = []
@@ -78,7 +84,26 @@ final class DockWatcher {
         return Self.readItem(selected)
     }
 
+    /// Finds the Dock's list and watches it. A Dock that has just started has no list yet, so a failed
+    /// try is repeated a few times, further and further apart.
     private func attach() {
+        retry?.cancel()
+        attachOnce()
+        switch status {
+        case .unexpected, .dockNotRunning:
+            guard let delay = DockStructure.retryDelay(afterFailures: failedAttempts) else { return }
+            failedAttempts += 1
+            retry = Task { [weak self] in
+                try? await Task.sleep(for: .seconds(delay))
+                guard !Task.isCancelled else { return }
+                self?.attach()
+            }
+        default:
+            failedAttempts = 0
+        }
+    }
+
+    private func attachOnce() {
         detach()
         guard AXIsProcessTrusted() else {
             status = .needsAccessibility

@@ -1,7 +1,7 @@
 // HoverDock version and update settings.
 
 // User-visible version (CFBundleShortVersionString), MAJOR.MINOR.PATCH. Set only when releasing.
-MARKETING_VERSION = 1.1.0
+MARKETING_VERSION = 1.1.1
 // Build number (CFBundleVersion). Release builds get theirs from Macloving; it is never shown.
 CURRENT_PROJECT_VERSION = 1
 

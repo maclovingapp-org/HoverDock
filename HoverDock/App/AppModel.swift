@@ -98,6 +98,10 @@ final class AppModel {
     /// Application Support, or (Debug builds only) a path given with `-HDSettingsPath`, or a temporary
     /// file while writing snapshots, so tools never touch the person's settings.
     private static var settingsURL: URL {
+        // Hosting unit tests: never the person's settings.
+        if ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] != nil {
+            return FileManager.default.temporaryDirectory.appendingPathComponent("HoverDock-tests-\(UUID().uuidString).json")
+        }
         #if DEBUG
         if let path = DebugTools.argument("-HDSettingsPath") { return URL(fileURLWithPath: path) }
         if DebugTools.argument("-HDSnapshots") != nil || DebugTools.argument("-HDListingSnapshots") != nil {
